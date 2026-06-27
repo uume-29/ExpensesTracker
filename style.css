@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.box{
+    background-color: gray;
+    height: 580px;
+    position: relative;
+    
+}
+.heading{
+    text-align: center;
+    padding: 10px;
+    text-decoration: underline;
+}
+.name{
+    margin: 10px;
+    width: 300px;
+    height: 25px;
+}
+.amount{
+    margin: 10px;
+    width: 300px;
+    height: 25px;
+}
+.Category{
+    margin: 10px;
+}
+.expenseCategory{
+    position: relative;
+    top: 7px;
+    width: 140px;
+}
+.date{
+    position: relative;
+    top: 5px;
+    left: 10px;
+}
+.datehead p{
+    position: relative;
+    left: 10px;
+    top: 3px;
+}
+.add{
+    text-align: center;
+    position: relative;
+    top: 20px;
+    left: 150px;
+    width: 120px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: white;
+}
+.total h2{
+    position: relative;
+    top: 40px;
+    left: 120px;
+
+}
+.expenseList{
+   position: relative;
+   top: 50px;
+}
